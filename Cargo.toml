@@ -1,0 +1,8 @@
+[package]
+name = "ratatui-grid"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+grid = "1.0.0"
+ratatui = "0.30.0"
