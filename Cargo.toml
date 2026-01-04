@@ -2,6 +2,11 @@
 name = "ratatui-grid"
 version = "0.1.0"
 edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "display grids with ratatui"
+repository = "https://github.com/Pyrite7/ratatui-grid"
+categories = ["command-line-utilities"]
+keywords = ["terminal", "grid"]
 
 [dependencies]
 grid = "1.0.0"
